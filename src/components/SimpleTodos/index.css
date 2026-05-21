@@ -1,0 +1,30 @@
+.bg-container {
+  border-width: 50px;
+  border-style: solid;
+  border: 3px solid #ff8542;
+  background-color: #ffc2a0;
+  min-height: 100vh;
+  padding: 50px;
+}
+
+.card {
+  background-color: #ffffff;
+  border-radius: 10px;
+  min-height: 30vh;
+  padding: 20px;
+}
+
+.heading {
+  color: #ff8542;
+  font-family: 'Roboto';
+  font-size: 36px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.todo-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
